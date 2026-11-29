@@ -16,8 +16,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-presentations-amp-talks",
-          title: "Presentations &amp; Talks",
+        },{id: "nav-talks-amp-software",
+          title: "Talks &amp; Software",
           description: "",
           section: "Navigation",
           handler: () => {
